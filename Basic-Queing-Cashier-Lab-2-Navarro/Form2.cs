@@ -46,6 +46,7 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
         private void btnRefresh_Click(object sender, EventArgs e)
         {
 
+            DisplayCashierQueue(CashierClass.CashierQueue);
         }
 
         private void btnNext_Click(object sender, EventArgs e)
@@ -59,6 +60,7 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 
                 DisplayCashierQueue(CashierClass.CashierQueue);
                 listCashierQueue.Items.Insert(0, serveredNumber);
+                CashierClass.CashierQueue.Dequeue();
 
 
             }
