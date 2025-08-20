@@ -26,7 +26,7 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 
 
 
-        private class CashierClass
+        public class CashierClass
         {
 
 

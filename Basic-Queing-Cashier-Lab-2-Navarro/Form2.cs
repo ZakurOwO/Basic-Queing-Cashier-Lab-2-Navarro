@@ -8,6 +8,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static Basic_Queing_Cashier_Lab_2_Navarro.Form1;
+
+
 
 namespace Basic_Queing_Cashier_Lab_2_Navarro
 {
@@ -15,14 +18,8 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
     {
         public Form2()
         {
+
             InitializeComponent();
-        }
-
-        private void btnRefresh_Click(object sender, EventArgs e)
-        {
-
-
-
         }
 
 
@@ -35,7 +32,40 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
             }
         }
 
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            DisplayCashierQueue(CashierClass.CashierQueue);
+        }
 
+
+        private void Form2_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnRefresh_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnNext_Click(object sender, EventArgs e)
+        {
+            if (CashierClass.CashierQueue.Count > 0)
+            {
+                String serveredNumber = CashierClass.CashierQueue.Dequeue();
+
+                MessageBox.Show("Now serving:" + serveredNumber);
+
+
+                DisplayCashierQueue(CashierClass.CashierQueue);
+
+
+            }
+            else { 
+            
+            MessageBox.Show("No more student in queue");
+            }
+        }
     }
 }
 
