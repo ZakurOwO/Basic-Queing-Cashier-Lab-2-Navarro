@@ -54,10 +54,11 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
             {
                 String serveredNumber = CashierClass.CashierQueue.Dequeue();
 
-                MessageBox.Show("Now serving:" + serveredNumber);
+
 
 
                 DisplayCashierQueue(CashierClass.CashierQueue);
+                listCashierQueue.Items.Insert(0, serveredNumber);
 
 
             }
@@ -65,6 +66,14 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
             
             MessageBox.Show("No more student in queue");
             }
+
+
+          
+        }
+
+        private void listCashierQueue_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

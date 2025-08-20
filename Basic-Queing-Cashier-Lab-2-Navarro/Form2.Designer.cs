@@ -66,6 +66,7 @@
             this.listCashierQueue.Name = "listCashierQueue";
             this.listCashierQueue.Size = new System.Drawing.Size(247, 238);
             this.listCashierQueue.TabIndex = 0;
+            this.listCashierQueue.SelectedIndexChanged += new System.EventHandler(this.listCashierQueue_SelectedIndexChanged);
             // 
             // Form2
             // 

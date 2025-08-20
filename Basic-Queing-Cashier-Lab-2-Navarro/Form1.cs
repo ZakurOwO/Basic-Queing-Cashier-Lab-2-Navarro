@@ -20,6 +20,8 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
         {
             InitializeComponent();
             cashierClass = new CashierClass();
+            Form2 form2 = new Form2();
+            form2.Show();
 
 
         }
@@ -66,6 +68,8 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
             lblQueue.Text = cashierClass.CashierGeneratedNumber("P - ");
             CashierClass.getNumberInQueue = lblQueue.Text;
             CashierClass.CashierQueue.Enqueue(CashierClass.getNumberInQueue);
+
+
 
         }
 
