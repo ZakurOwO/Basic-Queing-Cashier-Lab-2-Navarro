@@ -16,10 +16,12 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 {
     public partial class Form2 : Form
     {
+        Form3 form3 = new Form3();
         public Form2()
         {
 
             InitializeComponent();
+            form3.Show();
         }
 
 
@@ -34,7 +36,10 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-            DisplayCashierQueue(CashierClass.CashierQueue);
+            Timer timer = new Timer();
+            timer.Interval = (1 * 1000);
+            timer.Tick += new EventHandler(timer1_Tick);
+            timer.Start(); ;
         }
 
 
@@ -51,23 +56,19 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 
         private void btnNext_Click(object sender, EventArgs e)
         {
-            if (CashierClass.CashierQueue.Count > 0)
-            {
-                String serveredNumber = CashierClass.CashierQueue.Dequeue();
+            
+                String serveredNumber = CashierClass.CashierQueue.Peek();
+
+                form3.label1.Text = serveredNumber;
 
 
 
 
                 DisplayCashierQueue(CashierClass.CashierQueue);
-                listCashierQueue.Items.Insert(0, serveredNumber);
                 CashierClass.CashierQueue.Dequeue();
 
 
-            }
-            else { 
             
-            MessageBox.Show("No more student in queue");
-            }
 
 
           

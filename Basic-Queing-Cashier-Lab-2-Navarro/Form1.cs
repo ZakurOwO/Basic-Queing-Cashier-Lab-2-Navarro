@@ -16,6 +16,8 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
     {
 
         private CashierClass cashierClass = new CashierClass();
+
+        private CashierClass cashier;
         public Form1()
         {
             InitializeComponent();
@@ -35,6 +37,8 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
             private int x;
             public static string getNumberInQueue = "";
             public static Queue<string> CashierQueue;
+
+
             public CashierClass()
             {
                 x = 10000;
@@ -73,11 +77,11 @@ namespace Basic_Queing_Cashier_Lab_2_Navarro
 
         }
 
-
-      
-
+        private void Form1_Load(object sender, EventArgs e)
+        {
 
         }
+    }
 
     }
 
